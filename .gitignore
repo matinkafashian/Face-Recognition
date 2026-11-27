@@ -1,0 +1,6 @@
+known_faces/
+gallery.npz
+uploads/
+faces.faiss
+__pycache__/
+.venv/

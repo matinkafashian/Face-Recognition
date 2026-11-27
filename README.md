@@ -1,16 +1,12 @@
-# 🧠 Face Recognition with InsightFace + Flask
+# Face Recognition by Matin Skipper
 
-This project is a simple Flask-based web app that uses deep learning to recognize faces from photos.  
-Currently, it's trained to recognize **Cristiano Ronaldo** and **Lionel Messi**, but you can easily add or replace photos with anyone else!
+A local Flask application that compares an image with an enrolled gallery. InsightFace extracts a face embedding and FAISS finds the nearest normalized embedding by cosine similarity.
 
-## 🚀 Features
-- Upload any face photo and get a result: `Ronaldo`, `Messi`, or `Unknown`.
-- Lightweight and fast — runs on CPU using InsightFace + FAISS.
-- Responsive UI with Bootstrap.
-- You can replace training photos with your own to recognize different people.
+## Run locally
 
-## 🖼️ How to Add Your Own Faces
-Just put some clear images (JPG/PNG) of the person in the `known_faces/` folder, then run:
+1. Create a Python virtual environment and install the packages with **python -m pip install -r requirements.txt**.
+2. Add single-face photos you have permission to use under **known_faces/<label>/**.
+3. Run **python enroll.py**, then **python app.py**. Open **http://127.0.0.1:5000/**.
+4. Submit a single-face image. A match above the demo threshold is shown with its similarity score.
 
-```bash
-python enroll.py
+The application processes the submitted image in memory. Source photos and generated galleries are kept local. The demo uses the InsightFace buffalo_l model pack. Consult the model terms for your use case. A similarity score is not a calibrated probability. This source version is intended for local demonstration.

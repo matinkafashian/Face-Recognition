@@ -1,0 +1,6 @@
+Flask
+numpy
+opencv-python-headless
+faiss-cpu
+insightface
+onnxruntime
