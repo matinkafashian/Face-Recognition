@@ -1,4 +1,4 @@
-# Face Recognition by Matin Skipper
+# Face Recognition by Matin Kaffashianbilandi
 
 A local Flask application that compares an image with an enrolled gallery. InsightFace extracts a face embedding and FAISS finds the nearest normalized embedding by cosine similarity.
 
